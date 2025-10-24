@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Counter Program</title>
+    <style>
+      label {
+        font-size: 9rem;
+        display: block;
+        text-align: center;
+        font-family: helvetica;
+      }
+      div {
+        text-align: center;
+      }
+      button {
+        padding: 10px 40px;
+        margin: 5px;
+        background-color: green;
+        color: white;
+        border: none;
+        border-radius: 1rem;
+        transition: background-color 0.28s;
+      }
+      button:hover {
+        background-color: lightgreen;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <label id="myLabel">0</label>
+    <div>
+      <button id="D-btn">Decease</button>
+      <button id="I-btn">Increase</button>
+      <button id="R-btn">Reset</button>
+    </div>
+    <script>
+      /*
+let count= 0;
+document.getElementById("D-btn").onclick = function(){
+	count--;
+	document.getElementById("myLabel").innerHTML = count;
+	}
+document.getElementById("I-btn").onclick = function(){
+	count++;
+	document.getElementById("myLabel").innerHTML = count;
+	}
+document.getElementById("R-btn").onclick = function(){
+	count = 0;
+	document.getElementById("myLabel").innerHTML = count;
+	}
+    */
+      const decrease = document.getElementById("D-btn");
+      const increase = document.getElementById("I-btn");
+      const reset = document.getElementById("R-btn");
+      const label = document.getElementById("myLabel");
+      let count = 0;
+
+      decrease.onclick = function () {
+        count--;
+        label.innerHTML = count;
+      };
+      increase.onclick = function () {
+        count++;
+        label.innerHTML = count;
+      };
+      reset.onclick = function () {
+        count = 0;
+        label.innerHTML = count;
+      };
+    </script>
+  </body>
+</html>

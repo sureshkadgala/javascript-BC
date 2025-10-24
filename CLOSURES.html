@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Closures</title>
+  </head>
+  <body>
+    <button id="loginBtn" ">login</button>
+    <script>
+    // closures = A function with preserved and private data.
+    //            Give you access to an outer function's scope,
+    //            from an inner function
+    document.getElementById("loginBtn").onclick = login();
+
+    userInbox = 420.9;
+
+    function login(){
+            let userName = "suresh";
+            let userInbox = 1;   
+    function userAlert() {
+            alert(`${userName} you have ${userInbox} new messages!`);
+            userInbox = 0;
+      }
+    return userAlert; // assining inside function() to the main function
+                      // userAlert fun stores in main fun                
+    }
+      
+    </script>
+  </body>
+</html>

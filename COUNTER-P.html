@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Function Expression</title>
+    <style>
+      body {
+        text-align: center;
+      }
+      div {
+        height: 100px;
+      }
+      p {
+        font-size: 100px;
+      }
+      button {
+        font-size: 20px;
+        padding: 10px 15px;
+        margin: 5px;
+        border-radius: 10px;
+        border: none;
+        background-color: deepskyblue;
+        color: white;
+        cursor: pointer;
+        transition: 0.3s ease-in;
+      }
+      /* button:hover {
+        
+      } */
+      #increase {
+        background-color: green;
+      }
+      #increase:active {
+        transform: translateY(-4px);
+      }
+
+      #decrease {
+        background-color: red;
+      }
+      #decrease:active {
+        transform: translateY(4px);
+      }
+
+      #reset:active {
+        transform: scale(0.9);
+      }
+    </style>
+  </head>
+  <body>
+    <div><p id="label">0</p></div>
+
+    <button id="increase" onclick="i()">increase</button>
+    <button id="decrease" onclick="d()">decrease</button>
+    <button id="reset" onclick="r()">reset</button>
+
+    <script>
+      // mini project
+      let count = 0;
+      let p = document.getElementById("p");
+
+      function i() {
+        count += 1;
+        label.innerText = count;
+      }
+      function d() {
+        count -= 1;
+        label.innerText = count;
+      }
+      function r() {
+        count = 0;
+        label.innerText = count;
+      }
+    </script>
+  </body>
+</html>

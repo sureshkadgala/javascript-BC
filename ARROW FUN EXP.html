@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arrow function</title>
+  </head>
+  <body>
+    <script>
+      // arrow function = a concise way to write function expression good for single function that you use only once
+      //                (parameter)=> some code
+      //
+
+      //========with single parameter===============
+      const name = (customer) => {
+        console.log(`welcome ${customer}`);
+      };
+      name("harsha");
+
+      //=========without curly brackets(arrow fun)=============
+      const name1 = (customer) => console.log(`welcome ${customer}`);
+
+      name1("harsha");
+
+      //=========with two parameters===============
+
+      const greetings = (username, age) =>
+        console.log(`Hello ${username} your age is ${age}`);
+      console.log("happy birthday");
+
+      greetings("suresh", 20);
+
+      //=========return (arithmetic operators)=====
+
+      const percent = (x, y) => {
+        return (x / y) * 100;
+      };
+      console.log(`${percent(73.6, 100)}%`);
+
+      //=========without curly and return==========
+
+      const percentage = (x, y) => (x / y) * 100;
+      console.log(`${percent(73.6, 100)}%`);
+
+      //ExAMPLE  -1 (using normal function)=========
+
+      let grades = [100, 30, 50, 10, 70, 40];
+
+      grades.sort(descending);
+      grades.forEach(print);
+
+      function descending(x, y) {
+        return y - x;
+      }
+      function print(element) {
+        console.log(element);
+      }
+
+      // above Example -2  (using Arrow function expression )
+
+      let grade = [100, 30, 50, 10, 70, 40];
+
+      grade.sort((x, y) => {
+        return y - x;
+      });
+      grade.forEach((element) => {
+        console.log(element);
+      });
+
+      // above Example -3 (without curly brackets and return )
+
+      let grad = [100, 30, 50, 10, 70, 40];
+
+      grad.sort((x, y) => y - x);
+      grad.forEach((element) => console.log(element));
+
+      //
+      setTimeout(() => {
+        console.log("hi");
+      }, 3000);
+      //
+      setTimeout(() => console.log("Hello"), 3000);
+
+      //
+
+      const numbers = [1, 2, 3, 4, 5, 6, 7];
+
+      // const squares = numbers.map((element) => {
+      //   return Math.pow(element, 2);
+      // });
+      const squares = numbers.map((element) => Math.pow(element, 2));
+      console.log(squares);
+      const even = numbers.filter((element) => element % 2 === 0);
+      console.log(even);
+      const total = numbers.reduce(
+        (accumulator, element) => accumulator + element
+      );
+      console.log(`You total is ${total}`);
+    </script>
+  </body>
+</html>

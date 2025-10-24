@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>reduce( )</title>
+  </head>
+  <body>
+    <script>
+      // array.reduce() = reduces the elements of an array to a single value
+
+      //========EXAMPLE
+      let prices = [5, 20, 34, 4, 0, 9];
+      let total = prices.reduce(sum);
+
+      function sum(accumulator, element) {
+        return accumulator + element;
+      }
+      console.log(`The total is : ${total}`);
+
+      //=====STEP -1 accumulator value start with 0
+      // function sum(0, 5) {
+      //       return 5;
+      //     }
+      //=====STEP 2
+      // function sum(5, 20) {
+      //       return 25;
+      //     }
+      //=====STEP 3
+      // function sum(25, 34) {
+      //       return 59;
+      //     }
+
+      //=========EXAMPLE another way
+
+      let price = [5, 20, 34, 4, 0, 9];
+
+      let totalAmount = price.reduce((previous, next) => {
+        return previous + next;
+      }, 0);
+
+      console.log(`The total amount is ${totalAmount.toFixed(4)}`);
+
+      //==========EXAMPLE 2
+
+      const grade = [75, 50, 80, 85, 94, 65, 70];
+      const minimum = grade.reduce(getMin);
+
+      console.log(minimum);
+
+      function getMin(accumulator, element) {
+        return Math.min(accumulator, element);
+      }
+    </script>
+  </body>
+</html>

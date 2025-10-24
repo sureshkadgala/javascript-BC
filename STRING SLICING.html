@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>String Slicing</title>
+  </head>
+  <body>
+    <script>
+      // STRING SLICING = Creating a substring from a portion of another string
+      //                  string.slice(start. end)
+
+      const fullName = "Bro Code";
+
+      let firstName = fullName.slice(0, 3); //(index num , element num)
+      let lastName = fullName.slice(4, 8); //(index num , element num)
+      console.log(firstName);
+      console.log(lastName);
+
+      console.log(fullName.slice(4, 5));
+
+      //EXAMPLE
+      let name = "coder bro";
+
+      // userName = name.slice(0, name.indexOf(" ")); // c
+      userName = name.slice(0, name.indexOf("r")); // code
+
+      console.log(userName);
+
+      //EXAMPLE
+      let email = "sureshkadagala@gmail.com";
+
+      let userName1 = email.slice(0, email.indexOf("@"));
+      let extension = email.slice(email.indexOf("@"));
+
+      console.log(userName1); //
+      sureshkadagala;
+      console.log(extension); //@gmail.com
+    </script>
+  </body>
+</html>

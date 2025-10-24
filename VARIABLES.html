@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variables</title>
+  </head>
+  <p id="p1"></p>
+  <p id="p2"></p>
+  <p id="p3"></p>
+  <body>
+    <script>
+      // variables = A container that stores a value.
+      //             Behaves as if it were the value it contains.
+
+      // 1. declaration   let x;
+      // 2. assignment    x = 100;
+
+      // 1
+      let x;
+      x = 100;
+      console.log(x);
+
+      // 2
+      let y = 100;
+      console.log(y);
+
+      // 3
+      let name = "ravi"; //string
+      let rollNo = 32; // Number
+      let male = true; // Boolean
+
+      console.log(name);
+      console.log(rollNo);
+      console.log(male);
+
+      console.log(`Your are name is ${name} `);
+      console.log(`The roll.no is ${rollNo}`);
+      console.log(`Your sex is ${male}`);
+
+      console.log(typeof name);
+      console.log(typeof rollNo);
+      console.log(typeof male);
+
+      //4
+      let fullName = "Suresh Kadagala";
+      let age = 25;
+      let student = false;
+
+      document.getElementById("p1").innerHTML = `Your name is ${fullName}`;
+      document.getElementById("p2").innerHTML = age;
+      document.getElementById("p3").textContent = student;
+    </script>
+  </body>
+</html>

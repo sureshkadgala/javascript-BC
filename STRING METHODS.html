@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>String Methods</title>
+  </head>
+  <body>
+    <script>
+      // STRING METHODS = allow you to manipulation and work with text (strings)
+
+      let userName = " BroCode  ";
+      //   userName or code = userName.charAt(0); // we can store value in same variable or in any other variable
+      //   console.log(code);
+      console.log(userName.charAt(1)); //NUMBER
+      console.log(userName.indexOf("r")); // STRING
+      console.log(userName.lastIndexOf("o")); // STRING
+      console.log(userName.length); // STRING length (count's empty Space also)
+      console.log(userName.trim()); // Removes Extra Space
+      console.log(userName.toUpperCase()); // Upper Case Letters
+      console.log(userName.toLowerCase()); // Lower Case Letters
+      console.log(userName.repeat(3)); // Repeats
+
+      //replace & replaceAll
+      let phoneNumber = "123-456-789";
+
+      console.log(phoneNumber.replace("1", "5")); // it Replace only one
+      console.log(phoneNumber.replaceAll("-", "++")); // it ReplaceAll
+
+      //padStart & padEnd
+      console.log(phoneNumber.padStart(20, "0")); // From starting it adds "0" until 20 numbers
+      console.log(phoneNumber.padEnd(25, "7")); // From Ending it adds "7" until 25 numbers
+
+      // startWith
+      let userName1 = " Computer";
+
+      console.log(userName1.startsWith(" ")); // TRUE
+      console.log(userName1.startsWith("S")); // FALSE
+
+      let result = userName1.startsWith(" ");
+
+      if (result) {
+        console.log("Your username can't begin with ' '");
+      } else {
+        console.log(userName1);
+      }
+
+      //  includes
+      let userName2 = "system";
+
+      console.log(userName2.includes("m")); // TRUE
+      console.log(userName2.includes("z")); // FALSE
+
+      let result1 = userName2.includes(" ");
+
+      if (result1) {
+        console.log("Your username can't begin with ' '");
+      } else {
+        console.log(userName2);
+      }
+    </script>
+  </body>
+</html>

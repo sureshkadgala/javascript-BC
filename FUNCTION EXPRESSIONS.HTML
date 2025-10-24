@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // function declaration = define a reusable block of code that performs a specific task
+
+      // can be call the function before declaration
+      greeting();
+
+      function greeting() {
+        console.log("hello");
+      }
+
+      //==========================================================================================================
+      // 🔑 Main Differences Between Declaration & Expression
+      //==========================================================================================================
+      // Feature	       Function Declaration	                       Function Expression
+      //==========================================================================================================
+      // Syntax	           function name() {}	                       const name = function() {}
+      //
+      // Hoisting	       ✅ Hoisted (can use before definition)	 ❌ Not hoisted (must define first)
+      //
+      // Name	           Always has a name	                       Can be anonymous or named
+      //
+      // Usage	           For reusable, global functions	           For callbacks, inline, temporary functions
+      //==========================================================================================================
+
+      // function expressions = a way to define functions as values or variables
+
+      //1.callBacks in asynchronous operation
+      //2.higher-order function
+      //3.closures
+      //4.event listener
+
+      //we should call function after declaration only
+      // prints after 3 seconds(3000)
+      setTimeout(function () {
+        console.log("hi hi");
+      }, 3000);
+
+      const number = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      const squares = number.map(function (element) {
+        return Math.pow(element, 2);
+      });
+
+      const cubes = number.map(function (element) {
+        return Math.pow(element, 3);
+      });
+
+      const evenNum = number.filter(function (element) {
+        return element % 2 === 0;
+      });
+
+      const oddNum = number.filter(function (element) {
+        return element % 2 !== 0;
+      });
+
+      const total = number.reduce(function (accumulator, element) {
+        return accumulator + element;
+      });
+      console.log(total);
+    </script>
+  </body>
+</html>

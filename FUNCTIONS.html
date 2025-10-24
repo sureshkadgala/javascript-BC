@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Functions</title>
+  </head>
+  <body>
+    <script>
+      // FUNCTIONS = A section of reusable code.
+      //             Declare code once, use it whenever you want.
+      //             Call the function to execute that code.
+
+      //Example - 1
+      function happyBirthday() {
+        console.log("HAPPY BIRTHDAY DEAR");
+        console.log("HAPPY BIRTHDAY DEAR");
+        console.log("HAPPY BIRTHDAY DEAR");
+        console.log("HAPPY BIRTHDAY DEAR");
+      }
+      happyBirthday(); //function calling
+      // happyBirthday(); // how many times you call the function that many times it prints
+      //
+      //
+
+      // Example - 2 // parameters & arguments
+      function happy(age, username) {
+        console.log(`HAPPY BIRTHDAY DEAR ${username} `);
+        console.log(`HAPPY BIRTHDAY DEAR your age ${age}`);
+      }
+      happy("suresh", 22); // arguments
+
+      //
+      //
+
+      // Example - Normal Return function
+      function myFunction(x, y) {
+        let result = x + y; // assigning operation to the variable
+        return result;
+      }
+      let answer = myFunction(2, 3); // Assigning function call  to the Variable
+      console.log(answer); // 5
+      //console.log(myFunction(2, 3));//5
+
+      //
+      //
+
+      // Example - Anonymous Function (function without function name)
+      const a = function () {
+        console.log("anonymous");
+      };
+
+      a(); // calling the function with variable name
+
+      //
+      //
+
+      // Example - Arrow Function
+      const b = () => {
+        console.log("arrow function");
+      };
+      b();
+
+      //
+      //
+
+      // Example -Arrow short form
+      const c = () => 2 + 5;
+      console.log(c()); //7
+
+      //
+      //
+
+      // Example - By using return
+      function sub(x, y) {
+        return x * y;
+      }
+      console.log(sub(10, 9)); //90
+
+      //
+      //
+
+      // Example - By using if else
+      function even(number) {
+        if (number % 2 === 0) {
+          return true;
+        } else {
+          return false;
+        }
+      }
+      console.log(even(19));
+
+      //
+      //
+
+      // Example - Above function by using Ternary
+      function isEven(number) {
+        return number % 2 === 0 ? true : false;
+      }
+      console.log(isEven(19));
+
+      //
+      //
+
+      // Example -
+      function isValidEmail(email) {
+        // return email.includes("@") === 0 ? true : false;
+        //OR
+        if (email.includes("@")) {
+          return true;
+        } else {
+          return false;
+        }
+      }
+      console.log(isValidEmail("@bro")); //true
+      console.log(isValidEmail("bro.com")); //false
+      console.log(isValidEmail("@bro.com")); // true
+    </script>
+  </body>
+</html>

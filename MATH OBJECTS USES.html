@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Object Uses</title>
+  </head>
+  <body>
+    <script>
+      // Math = built-in object that provides a collection of properties and methods
+
+      let x = 81;
+      let y = 2;
+      let z = 10;
+
+      // z = Math.round(x); // round to the nearest 3.22 = 3
+      // z = Math.floor(x); // down's the number 3.99 = 3
+      // z = Math.ceil(x);  // up's the number 3.21 = 4
+      // z = Math.trunc(x); // removes the decimal number ex: 3.44 = 3 and 3.99 = 3
+      // z = Math.abs(x);   // removes the negative  -3.45 => 3.45
+      // z = Math.pow(x,y); // x=3, y=2 => 3**2 (X square) = 9
+      z = Math.sqrt(x); // x=81 => 9 (square root of x(81))
+
+      console.log(z);
+
+      let a = 3;
+      let b = 40;
+      let c = 8;
+      let max = Math.max(a, b, c);
+      let min = Math.min(a, b, c);
+
+      console.log(max); //40
+      console.log(min); //3
+    </script>
+  </body>
+</html>

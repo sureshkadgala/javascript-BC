@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>While Loops</title>
+  </head>
+  <body>
+    <script>
+      // WHILE LOOP = repeat some code WHILE some Condition is True
+
+      // Example - While Loop
+      //  let userName1 = "";
+
+      //   while (userName1 === "" || userName1 === null) {
+      //     userName = window.prompt("( While ) Enter your name:");
+      //   }
+
+      //   console.log(`Hello ${userName1}`);
+
+      // Example - Do While ( first runs the code then checks the condition)
+
+      //   let userName2 = "";
+
+      //   do {
+      //     userName2 = window.prompt("( do- while ) Enter you name"); // code runs first
+      //   } while (userName2 === "" || userName2 === null); // checks the condition
+
+      //   console.log(userName2);
+
+      //
+
+      let loggedIn = false;
+      let username;
+      let password;
+      // (!loggedIn) ! NOT operator coverts False into True
+      while (!loggedIn) {
+        username = window.prompt(`Enter your username`);
+        password = window.prompt(`Enter your password`);
+
+        if (username === "suresh.kadagala" && password === "123456789") {
+          loggedIn = true;
+          console.log("You are logged in!");
+        } else {
+          console.log("Invalid credentials! Please try again");
+        }
+      }
+    </script>
+  </body>
+</html>

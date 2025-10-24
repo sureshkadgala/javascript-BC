@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Input</title>
+  </head>
+  <body>
+    <h2 id="myH2">Welcome</h2>
+
+    <label>Username</label> <br /><br />
+
+    <input id="myInput" />
+
+    <button id="mySubmit" onclick="myFunction()">submit</button>
+
+    <script>
+      // How to accept user input
+
+      // 1. Easy Way = window.prompt
+      // 2. Professional Way = HTML textbox
+
+      // 1. Easy Way
+
+      /* let username;
+
+        username = window.prompt("What is your name ?");
+            console.log(username);
+      */
+
+      // 2. Professional Way ( Prints in console )
+
+      /*let username;
+
+      function myFunction() {
+        username = document.getElementById("myInput").value;
+
+        console.log(username);
+      }
+      */
+
+      // 2. Professional Way ( Prints in HTML body  )
+
+      let username;
+
+      function myFunction() {
+        username = document.querySelector("#myInput").value;
+        document.getElementById("myH2").textContent = `Hello ${username}`;
+      }
+    </script>
+  </body>
+</html>

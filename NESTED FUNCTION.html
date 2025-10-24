@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEsted Function</title>
+  </head>
+  <body>
+    <script>
+      // nested function = Function inside other function.
+      //                   Outer function have access to inner function
+      //                   Inner function are "hidden" from outside the outer function
+      //                   used in closures ( future video topic)
+
+      let userName = "suresh";
+      let userInbox = 0;
+
+      login();
+      // calling both functions in 1 function (nested function)
+      function login() {
+        displayUserName();
+        displayUserInbox();
+      }
+
+      function displayUserName() {
+        console.log(`welcome ${userName}`);
+      }
+      function displayUserInbox() {
+        console.log(`you have ${userInbox} inbox messages`);
+      }
+    </script>
+  </body>
+</html>

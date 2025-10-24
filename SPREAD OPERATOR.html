@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spread Operator</title>
+  </head>
+  <body>
+    <script>
+      // spread operator =  ... allows an iterable such as an
+      //                                  array or string to be expanded
+      //                                   in to separate elements
+      //                                  (unpacks the elements)
+
+      // ------------ EXAMPLE 1 ------------
+      let numbers = [1, 2, 3, 4, 5];
+      let maximum = Math.max(...numbers);
+      let minimum = Math.min(...numbers);
+
+      console.log(maximum);
+
+      // ------------ EXAMPLE 2 ------------
+      let username = "Bro Code";
+      let letters = [...username].join("-");
+
+      console.log(letters);
+
+      // ------------ EXAMPLE 3 ------------
+      let fruits = ["apple", "orange", "banana"];
+      let vegetables = ["carrots", "celery", "potatoes"];
+      let foods = [...fruits, ...vegetables, "eggs", "milk"];
+
+      console.log(foods);
+    </script>
+  </body>
+</html>

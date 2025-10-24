@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>filter( )</title>
+  </head>
+  <body>
+    <script>
+      //array.filter() = creates a new array by filtering out elements
+
+      let ages = [18, 19, 16, 21, 9, 19, 5];
+      let adults = ages.filter(checkAge);
+
+      adults.forEach(print);
+
+      function checkAge(element) {
+        return element >= 18;
+      }
+      function print(element) {
+        console.log(element);
+      }
+
+      //============EXAMPLE - another way (arrow function)
+
+      let age = [18, 19, 16, 21, 9, 19, 5];
+      let adult = age.filter((element) => {
+        return element >= 18;
+      });
+      console.log(adult);
+
+      //===========EXAMPLE 2  evenNum===============
+
+      let numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      let evenNum = numbers.filter((element, index, array) => {
+        return element % 2 === 0;
+      });
+
+      // console.log(evenNum);
+
+      evenNum.forEach((element) => {
+        console.log(element);
+      });
+
+      //===========EXAMPLE 3  oddNum===============
+
+      let numbers1 = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
+      let oddNum = numbers.filter((element, index, array) => {
+        return element % 2 !== 0;
+      });
+
+      //console.log(oddNum);
+
+      oddNum.forEach((element) => {
+        console.log(element);
+      });
+
+      //============EXAMPLE 3======================
+
+      const words = ["apple", "orange", "watermelon", "pomegranate", "coconut"];
+      const shortWords = words.filter(getShortWords);
+      const longWords = words.filter(getlongWords);
+
+      console.log(shortWords);
+      console.log(longWords);
+
+      function getShortWords(element) {
+        return element.length <= 6;
+      }
+
+      function getlongWords(element) {
+        return element.length > 6;
+      }
+    </script>
+  </body>
+</html>

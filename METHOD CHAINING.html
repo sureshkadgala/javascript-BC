@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Method Chaining</title>
+  </head>
+  <body>
+    <script>
+      // METHOD CHAINING = Calling one method after in one continuous line of code.
+
+      //----------NO METHOD CHAINING------------
+      /* let userName = window.prompt("Enter your User-Name-1: ");
+
+      userName = userName.trim();
+      let letter = userName.charAt(0);
+      letter = letter.toUpperCase();
+
+      let extraCharacter = userName.slice(1);
+      extraCharacter = extraCharacter.toLocaleLowerCase();
+      userName = letter + extraCharacter;
+
+      console.log(userName);  */
+
+      //----------METHOD CHAINING---------------
+
+      let userName1 = window.prompt("Enter your id-Name-2: ");
+      userName1 =
+        userName1.trim().charAt(0).toUpperCase() + //  + (concatenation)
+        userName1.trim().slice(1).toLocaleLowerCase();
+
+      console.log(userName1);
+    </script>
+  </body>
+</html>

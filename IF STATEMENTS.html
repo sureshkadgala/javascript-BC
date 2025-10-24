@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>If Statements</title>
+  </head>
+  <body>
+    <label id="myLabel">Enter Your Age</label><br /><br />
+    <input id="myInput" type="text" /><br /><br />
+    <button id="myButton">SUBMIT</button>
+    <p id="myResult"></p>
+    <script>
+      const input = document.getElementById("myInput");
+      const button = document.getElementById("myButton");
+      const result = document.getElementById("myResult");
+      let age;
+
+      button.onclick = function () {
+        age = myInput.value;
+        //  age = Number(age); // Convert input into Number
+
+        if (age >= 0 && age < 13) {
+          result.textContent = "You a kid";
+        } else if (age >= 13 && age < 18) {
+          result.textContent = "You are a teenager";
+        } else if (age >= 18 && age < 25) {
+          result.textContent = "You are an adult";
+        } else if (age >= 25 && age <= 30) {
+          result.textContent = "You are a youth ";
+        } else if (age > 30) {
+          result.textContent = "You are a citizen";
+        } else {
+          result.textContent = "invalid age";
+        }
+      };
+      //If Statements = if a condition is true, execute some code
+      //                if not, do something else
+
+      // if else
+
+      // Ex:-1
+      let age0 = 66;
+
+      if (age0 >= 18) {
+        console.log("You are old enough to enter this site");
+      } else {
+        console.log("You must be 18+ to enter this site");
+      }
+
+      // Ex:-2
+      let time = 9;
+
+      if (time < 12) {
+        console.log("Good morning");
+      } else {
+        console.log("Good afternoon");
+      }
+
+      // Ex:-3
+      let isStudent = true;
+
+      if (isStudent) {
+        console.log("You are a Student");
+      } else {
+        console.log("You are not a Student");
+      }
+
+      //  nested if else
+
+      let age1 = 18;
+      let hasLicense = true; // boolean
+
+      if (age1 >= 18) {
+        console.log("You are old enough to drive");
+
+        if (hasLicense) {
+          console.log("You have your license");
+        } else {
+          console.log("You don't have your license yet !");
+        }
+      } else {
+        console.log("You must be 18+ to drive");
+      }
+
+      //   else if
+
+      let age2 = 13;
+
+      if (age2 == 0) {
+        console.log("You are not born yet!");
+      } else if (age2 < 13) {
+        console.log("You are a child");
+      } else if (age2 >= 60) {
+        console.log("You are a senior citizen");
+      } else if (age2 >= 13) {
+        console.log("You are a teenager");
+      } else {
+        console.log("You are not a human");
+      }
+    </script>
+  </body>
+</html>

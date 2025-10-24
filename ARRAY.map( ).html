@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>array.map()</title>
+  </head>
+  <body>
+    <script>
+      //============array.map() = accept a callback that function to each element of an array,then return a new array
+
+      let numbers = [1, 2, 3, 4, 5];
+      let squares = numbers.map((element) => {
+        return Math.pow(element, 3);
+      });
+      // console.log(squares); // it prints in [array form]
+
+      //we use forEach to call arrays in one by one form
+      squares.forEach((element) => {
+        console.log(element);
+      });
+
+      //============EXAMPLE -another way========================
+
+      let num = [1, 2, 3, 4, 5];
+
+      let answer = num.map((element) => {
+        return element * 2;
+      });
+      console.log(answer); // it prints in [array form]
+
+      //============EXAMPLE
+
+      let students = ["suresh", "bro", "code"];
+
+      let studentsUpper = students.map(upperCase);
+      let lowerLetters = students.map(upperCase);
+
+      function upperCase(element) {
+        return element.toUpperCase();
+      }
+      // console.log(studentsUpper);
+      studentsUpper.forEach((element) => {
+        console.log(element);
+      });
+
+      //============EXAMPLE
+
+      const dates = ["2024-1-10", "2025-2-20", "2026-3-30"];
+      const newDates = dates.map(formateDates);
+
+      function formateDates(element) {
+        const parts = element.split("-");
+        return `${parts[1]}/${parts[2]}/${parts[0]}`;
+      }
+      console.log(newDates);
+    </script>
+  </body>
+</html>

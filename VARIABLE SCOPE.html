@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Variable Scope</title>
+  </head>
+  <body>
+    <script>
+      // VARIABLE SCOPE = where a variable is recognized and accessible (Local vs Global)
+
+      // Local variable = A variable that is declared inside a function (or block, if using let or const)
+
+      // Example - 1
+
+      myFunction1();
+
+      function myFunction1() {
+        let x = 1; // local variable
+        console.log(x);
+      }
+
+      // Example - 2
+
+      function greet() {
+        let name = "Suresh"; // local variable
+        console.log("Hello " + name);
+      }
+
+      greet(); // function calling
+      console.log(name); // ❌ Error: name is not defined
+
+      // Global Variable = A variable that is declared outside a function .
+
+      // Example - 1
+
+      let z = 20; // Global variable (declaring out of the function)
+      function day() {
+        console.log(z);
+      }
+      day();
+    </script>
+  </body>
+</html>

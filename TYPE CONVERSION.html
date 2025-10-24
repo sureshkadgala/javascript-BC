@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Type Conversion</title>
+  </head>
+  <body>
+    <script>
+      // Type Conversion = Change the data type of a value to another
+      //                  ( string, number, boolean )
+      /*
+      let age = window.prompt("How old are you ?");
+      age = Number(age); // converting String into Number
+      age += 1;
+      console.log(age, typeof age);
+      */
+
+      // Giving string value
+      let a = "pizza";
+      let b = "pizza";
+      let c = "pizza";
+
+      a = Number(a);
+      b = String(b);
+      c = Boolean(c);
+
+      console.log(a, typeof a); // Nan 'number'
+      console.log(b, typeof b); // pizza 'string'
+      console.log(c, typeof c); // true 'boolean'
+
+      // Giving 0 value
+      let d = "0";
+      let e = "0";
+      let f = "0";
+
+      d = Number(d);
+      e = String(e);
+      f = Boolean(f);
+
+      console.log(d, typeof d); // 0 'number'
+      console.log(e, typeof e); // 0 string
+      console.log(f, typeof f); // true 'boolean'
+
+      // Giving empty value
+      let g = "";
+      let h = "";
+      let i = "";
+
+      g = Number(g);
+      h = String(h);
+      i = Boolean(i);
+
+      console.log(g, typeof g); // 0 'number'
+      console.log(h, typeof h); // string
+      console.log(i, typeof i); // false 'boolean'
+
+      // Giving  undefined Sting
+      let x;
+      let y;
+      let z;
+
+      x = Number(x);
+      y = String(y);
+      z = Boolean(z);
+
+      console.log(x, typeof x); // NaN 'string'
+      console.log(y, typeof y); // undefined string
+      console.log(z, typeof z); // false 'boolean'
+    </script>
+  </body>
+</html>

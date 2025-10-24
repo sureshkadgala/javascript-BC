@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // Object = a collection of related properties and/or methods can represent real world objects (people,product,places)
+      //         object ={key:value,
+      //                  function()}
+      const person1 = {
+        firstName: "suresh",
+        lastName: "kadagala",
+        age: 22,
+        education: {
+          graduation: "bsc",
+          inter: "mpc",
+          ssc: 10,
+        },
+        isEmployed: true,
+        sayHello: function () {
+          console.log("Hello");
+        },
+        sayBye: () => console.log("bye"),
+      };
+      person1["fullName"] = "sureshkadagala";
+
+      console.log(person1.firstName); //string
+      console.log(person1["lastName"]); //bracket notation
+      console.log(person1["fullName"]);
+      console.log(person1.fullName);
+      console.log(person1.age); //number
+      console.log(person1.isEmployed); //boolean
+      console.log(person1.education.inter); //nested object
+      person1.sayHello(); //function
+      person1.sayBye(); //arrow function
+    </script>
+  </body>
+</html>

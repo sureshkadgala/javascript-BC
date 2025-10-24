@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sort an array of numbers</title>
+  </head>
+  <body>
+    <script>
+      let grades = [100, 90, 80, 70, 60, 50, 40];
+
+      grades = grades.sort(ascendingSort);
+
+      // grades = grades.sort(descendingSort);
+
+      grades.forEach(print);
+
+      function descendingSort(element, index) {
+        return index - element;
+      }
+      function ascendingSort(element, index) {
+        return element - index;
+      }
+      function print(element) {
+        console.log(element);
+      }
+
+      let marks = [100, 90, 80, 70, 60, 50, 40];
+
+      //ascendingSort
+      // marks = marks.sort((x, y) => {
+      //   return x - y;
+      // });
+
+      //descendingSort
+      marks = marks.sort((x, y) => {
+        return y - x;
+      });
+
+      marks.forEach((element) => {
+        console.log(element);
+      });
+    </script>
+  </body>
+</html>
